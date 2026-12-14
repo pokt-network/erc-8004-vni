@@ -10,10 +10,10 @@ current `interfaceId` (`0x63f3aaf9`); it changes if the interface's functions ch
 
 ## [Unreleased]
 
-### Fixes from Bryan's review
+### Review fixes
 
-Wording from Bryan's review of
-[ethereum/ERCs#1808](https://github.com/ethereum/ERCs/pull/1808#issuecomment-7289829566),
+Wording for the points raised in
+[this review comment on ethereum/ERCs#1808](https://github.com/ethereum/ERCs/pull/1808#issuecomment-7289829566),
 proposed ahead of upstream. `erc-8294.md` and `schema/policy-v1.schema.json` therefore
 differ from upstream `4655be2` on this branch. All test vectors were recomputed.
 
